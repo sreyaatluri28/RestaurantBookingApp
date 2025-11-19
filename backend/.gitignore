@@ -1,0 +1,88 @@
+# Python bytecode files
+*.py[cod]
+__pycache__/
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environment
+backendvenv/
+env/
+ENV/
+.backendvenv/
+.venv/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Media files
+media/
+
+# Static files (collected)
+staticfiles/
+
+# If you are using celery beat schedule file
+celerybeat-schedule
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Pytest cache
+.cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# dotenv
+.env
+.env.*
+
+# Editor directories and files
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# Other files to ignore
+*.pot
+*.mo
+*.swp
+*.bak
+*~
+
+
+#random files
+booktable/apps/yelp_dataset_business.json
+booktable/db_backup.json
+booktable/apps/importYelpData.py

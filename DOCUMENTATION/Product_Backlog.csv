@@ -1,0 +1,39 @@
+Epic,User Story / Task
+Project Setup & Team Coordination,Initialize GitHub repository via GitHub Classroom
+Project Setup & Team Coordination,"Define team roles (Backend, Frontend, DB)"
+Project Setup & Team Coordination,Set up local dev environments and shared database access
+Project Setup & Team Coordination,Create initial user stories and sprint backlog
+Project Setup & Team Coordination,Draft UI wireframes using sketches and Figma
+Backend Development (Django + PostgreSQL),"Initialize Django project and set up data models (User, Restaurant, Booking, Review)"
+Backend Development (Django + PostgreSQL),Establish DB connection and test model relationships
+Backend Development (Django + PostgreSQL),"Implement role-based login: Customer, RestaurantManager, Admin"
+Backend Development (Django + PostgreSQL),Document routes and test with Postman
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for user registration/login
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for restaurant creation and listing retrieval
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for review submission and retrieval
+Backend Development (Django + PostgreSQL),"Develop RESTful APIs for booking creation, deletion, and fetch"
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for RestaurantManager update
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for Admin approval/rejection of listings
+Backend Development (Django + PostgreSQL),Develop RESTful APIs for Admin deletion of listings
+API Features & Logic,Add field validators to APIs
+API Features & Logic,Implement manual approval for RestaurantManager
+API Features & Logic,"Add search functionality: by name, cuisine, city"
+API Features & Logic,Add time-based filtering for available slots
+API Features & Logic,Link customers to booking via foreign keys
+API Features & Logic,Count daily bookings per restaurant
+API Features & Logic,Integrate unit tests for Manager APIs
+Frontend Functionality (Next.js),Build customer home screen with search and filters
+Frontend Functionality (Next.js),Implement booking form and confirmation UI
+Frontend Functionality (Next.js),"Display restaurant listings with name, rating, cost"
+Frontend Functionality (Next.js),Create restaurant detail page with time slot display
+Frontend Functionality (Next.js),"Integrate review display (stars, comments)"
+Frontend Functionality (Next.js),Display Google Maps location per restaurant
+Frontend Functionality (Next.js),Build Manager dashboard: listing management
+Frontend Functionality (Next.js),Create Admin interface: approvals and deletions
+Frontend Functionality (Next.js),Ensure layout consistency across roles
+"Testing, Documentation & Demo Prep","Test full API flow: booking, reviews, updates"
+"Testing, Documentation & Demo Prep","Fix edge cases (e.g., double bookings, invalid dates)"
+"Testing, Documentation & Demo Prep",Write and consolidate backend API documentation
+"Testing, Documentation & Demo Prep","Maintain GitHub README with setup, overview, team info, features"
+"Testing, Documentation & Demo Prep",Create UML component diagram and deployment layout
+"Testing, Documentation & Demo Prep",Conduct internal Demo Day dry-run
